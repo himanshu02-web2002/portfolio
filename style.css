@@ -1,0 +1,417 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+:root {
+  --bg-dark: #0f172a;
+  --bg-darker: #020617;
+  --card-bg: #111827;
+  --text-light: #e5e7eb;
+  --text-muted: #9ca3af;
+  --blue: #3b82f6;
+  --blue-glow: rgba(59, 130, 246, 0.35);
+}
+
+/* ===== BODY ===== */
+body {
+  background: linear-gradient(180deg, var(--bg-darker), var(--bg-dark));
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.navbar nav a {
+  color: var(--text-light);
+  margin: 0 14px;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--blue);
+  transition: width 0.3s ease;
+}
+
+.navbar nav a:hover::after {
+  width: 100%;
+}
+
+.btn-outline {
+  padding: 8px 18px;
+  border: 1px solid var(--blue);
+  color: var(--blue);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 0 15px var(--blue-glow);
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 8% 60px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero h2 {
+  font-size: 24px;
+  margin: 10px 0;
+  color: var(--text-muted);
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 18px auto 30px;
+  color: var(--text-muted);
+}
+
+.hero-buttons a {
+  margin: 0 10px;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  background: var(--blue);
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 20px var(--blue-glow);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 1px solid var(--blue);
+  color: var(--blue);
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.section.dark {
+  background: var(--bg-darker);
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  max-width: 800px;
+  margin: auto;
+  color: var(--text-muted);
+}
+
+/* ===== SKILLS ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.skill-box {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px var(--blue-glow);
+}
+
+.skill-box h3 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px var(--blue-glow);
+}
+
+.project-card h3 {
+  color: var(--blue);
+  margin-bottom: 12px;
+}
+
+.project-links {
+  margin-top: 20px;
+}
+
+/* ===== CONTACT ===== */
+.contact-form {
+  max-width: 500px;
+  margin: 40px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: var(--card-bg);
+  color: #fff;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+  color: var(--text-muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar nav {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .section {
+    padding: 70px 6%;
+  }
+}
+/* ===== SCROLL ANIMATION ===== */
+.section,
+.hero {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.section.show,
+.hero.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Active Nav Link */
+nav a.active {
+  color: var(--blue);
+}
+/* ===== HERO IMAGE PROFESSIONAL STYLE ===== */
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-glow {
+  padding: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.6);
+}
+
+.image-glow img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #020617;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .image-glow img {
+    width: 220px;
+    height: 220px;
+  }
+}
+/* ===== CONTACT BUTTONS ===== */
+.contact-buttons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.contact-btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* WhatsApp */
+.contact-btn.whatsapp {
+  background: #25D366;
+  color: #fff;
+}
+
+.contact-btn.whatsapp:hover {
+  box-shadow: 0 0 25px rgba(37, 211, 102, 0.6);
+  transform: translateY(-4px);
+}
+
+/* Email */
+.contact-btn.email {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.contact-btn.email:hover {
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.6);
+  transform: translateY(-4px);
+}
+
+/* Instagram */
+.contact-btn.instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+  color: #fff;
+}
+
+.contact-btn.instagram:hover {
+  box-shadow: 0 0 25px rgba(221, 42, 123, 0.6);
+  transform: translateY(-4px);
+}
+/* ===== WHATSAPP FLOATING BUTTON ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  background-color: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 0 20px rgba(37, 211, 102, 0.6);
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(37, 211, 102, 0.9);
+}
+
+/* Mobile tweak */
+@media (max-width: 768px) {
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+}
